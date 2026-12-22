@@ -4,7 +4,7 @@
 
 [![test](https://github.com/lightrivers/dsh-proxy-switch/actions/workflows/test.yml/badge.svg)](https://github.com/lightrivers/dsh-proxy-switch/actions/workflows/test.yml)
 [![npm](https://img.shields.io/npm/v/@lightrivers/dsh-proxy-switch?label=npm)](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 [![DeepSeek Harness 0.2.x](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4176e6.svg)](#requirements)
 [![platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)](#requirements)
 
@@ -43,7 +43,7 @@ Why it happens: a proxy in TUN mode answers every DNS lookup with a "fake" addre
 | DeepSeek Harness | Desktop 0.2.1 and 0.2.2 (0.2.2-rc.1 tested) |
 | System | macOS (fully verified); Windows and Linux (supported in code, not yet fully verified on real machines) |
 | Proxy | A local HTTP proxy or "mixed port" (Clash / mihomo / Clash Verge, Surge, v2rayN all provide one). SOCKS and PAC are not supported |
-| License | [MIT](LICENSE) |
+| License | [MITNC-1.0](LICENSE) |
 
 ## Install
 
@@ -212,4 +212,4 @@ Runtime packages must stay in `peerDependencies`, never `dependencies`; a second
 
 ## License
 
-[MIT](LICENSE) © lightrivers
+[MITNC-1.0](LICENSE) © lightrivers

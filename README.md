@@ -4,7 +4,7 @@
 
 [![test](https://github.com/lightrivers/dsh-proxy-switch/actions/workflows/test.yml/badge.svg)](https://github.com/lightrivers/dsh-proxy-switch/actions/workflows/test.yml)
 [![npm](https://img.shields.io/npm/v/@lightrivers/dsh-proxy-switch?label=npm)](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 [![DeepSeek Harness 0.2.x](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4176e6.svg)](#环境要求)
 [![platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)](#环境要求)
 
@@ -48,7 +48,7 @@
 | DeepSeek Harness | 桌面版 0.2.1、0.2.2（0.2.2-rc.1 已测） |
 | 系统 | macOS（已完整验证）；Windows、Linux（代码已支持，尚未在真机上完整验证） |
 | 代理 | 本机的 HTTP 代理或"混合端口"（Clash / mihomo / Clash Verge、Surge、v2rayN 等都有）。不支持 SOCKS、PAC |
-| 许可证 | [MIT](LICENSE) |
+| 许可证 | [MITNC-1.0](LICENSE) |
 
 ## 安装
 
@@ -217,4 +217,4 @@ node scripts/e2e-web-fetch-warning.mjs     # web_fetch 结果附带的警告文�
 
 ## License
 
-[MIT](LICENSE) © lightrivers
+[MITNC-1.0](LICENSE) © lightrivers
