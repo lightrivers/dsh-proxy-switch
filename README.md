@@ -5,7 +5,7 @@
 [![test](https://github.com/lightrivers/dsh-proxy-switch/actions/workflows/test.yml/badge.svg)](https://github.com/lightrivers/dsh-proxy-switch/actions/workflows/test.yml)
 [![npm](https://img.shields.io/npm/v/@lightrivers/dsh-proxy-switch?label=npm)](https://www.npmjs.com/package/@lightrivers/dsh-proxy-switch)
 [![license: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
-[![DeepSeek Harness 0.2.x](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4176e6.svg)](#环境要求)
+[![DeepSeek Harness 0.2.x | 0.3.0-rc.4](https://img.shields.io/badge/DeepSeek%20Harness-0.2.x%20%7C%200.3.0--rc.4-4176e6.svg)](#环境要求)
 [![platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-lightgrey.svg)](#环境要求)
 
 中文 · [English](README.en.md)
@@ -45,7 +45,7 @@
 
 | 项目 | 要求 |
 |---|---|
-| DeepSeek Harness | 桌面版 0.2.1、0.2.2（0.2.2-rc.1 已测） |
+| DeepSeek Harness | 桌面版 0.2.1、0.2.2、0.3.0-rc.4 |
 | 系统 | macOS（已完整验证）；Windows、Linux（代码已支持，尚未在真机上完整验证） |
 | 代理 | 本机的 HTTP 代理或"混合端口"（Clash / mihomo / Clash Verge、Surge、v2rayN 等都有）。不支持 SOCKS、PAC |
 | 许可证 | [MITNC-1.0](LICENSE) |
@@ -210,6 +210,7 @@ node scripts/e2e-web-fetch-warning.mjs     # web_fetch 结果附带的警告文�
 
 ## 更新记录
 
+- **0.4.5**：兼容 DeepSeek Harness 0.3.0-rc.4。`engines.dsh` 与运行时 peer 范围允许 0.3.0-rc.4，0.2.x 兼容路径保持不变。
 - **0.4.4**：兼容 DeepSeek Harness 0.2.2（新版 web_fetch 接口），修复在 0.2.2 预览版上抓网页报错。
 - **0.4.3**：修复部分代理返回 IPv6 形式的 fake-IP（如 `::ffff:0:c612:55`）时被转发模式误拒；npm 包不再包含测试脚本。
 - **0.4.0**：新增「自动」模式和代理自动检测（系统代理、环境变量、常用端口）；重做面板和侧栏小按钮，线路图直接标出问题在哪；按对抗性安全审查加固（私有通道令牌、控制接口 Host 校验、走代理时的本地目标检查、HTTPS 握手超时等，详见 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)）。
